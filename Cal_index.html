@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year Calendar</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Year Calendar</h1>
+            <div class="year-selector">
+                <button id="prevYear">&lt;</button>
+                <input type="number" id="yearInput" min="1900" max="2100" value="2025">
+                <button id="nextYear">&gt;</button>
+            </div>
+        </header>
+        <div id="calendar-grid" class="calendar-grid"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
